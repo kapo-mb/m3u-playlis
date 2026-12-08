@@ -89,6 +89,17 @@ https://stream.shams.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Syria TV" tvg-name="RED" tvg-logo="https://i.imgur.com/abc123.png" group-title="Arabic", RED
 https://live.kwikmotion.com/redtvlive/redtv.smil/redtvpublish/redtv_source/chunks.m3u8
 
+#EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD",Nickelodeon Arabia (1080i)
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+
+#EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD",Spacetoon Arabic (576p)
+#EXTVLCOPT:http-referrer=https://spacetoon.com
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+
+#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD",Star World Middle East (720p)
+http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
+#EXTINF:-1 tvg-id="AlMashhad.ae@SD",Al Mashhad (1080p)
+https://fastly.live.brightcove.com/6385343550112/ap-south-1/6313884884001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWR2d3RnLmVncmVzcy5qYXYzemwiLCJhY2NvdW50X2lkIjoiNjMxMzg4NDg4NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MzEzODg0ODg0MDAxIl0sImp0aSI6IjYzODUzNDM1NTAxMTIifQ.OXCUOblTM-ZkjiyDxPav01or3H6GE5cbGOp1qXlLERk/playlist-hls-dvr.m3u8
 #EXTINF:-1 tvg-id="Syria TV" tvg-name="AL Arabiye" tvg-logo="https://i.imgur.com/abc123.png" group-title="Arabic", AL Arabiye
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8
 
@@ -107,7 +118,7 @@ https://stream.skynewsarabia.com/hls/index.m3u8
 https://live-hls-web-aja.getaj.net/AJA/01.m3u8
 
 #EXTINF:-1 tvg-id="Aljazeera" tvg-name="Aljazeera 2" tvg-logo="https://i.imgur.com/abc123.png" group-title="Arabic", Aljazeera 2
-https://live-hls-web-aja2-gcp.thehlive.com/AJA2/01.m3u8
+https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
 
 #EXTINF:-1 tvg-id="Aljazeera" tvg-name="Al Sharq news" tvg-logo="https://i.imgur.com/abc123.png" group-title="Arabic", Al Sharq news
 https://live-news.asharq.com/asharq_1080p30.m3u8
@@ -176,7 +187,5 @@ https://cdn.hayastantv.com:8088/nor-hayastan/tracks-v1a1/mono.m3u8?token=f774493
 https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
 
 
-#EXTINF:-1 tvg-id="FROM" tvg-name="FROM" tvg-logo="https://i.imgur.com/abc123.png" group-title="Armenian", goat
-https://egy38ssdffdvwerwe432vxcvxcvbcx321scvxv45cdsw1dfdsfsd.visitmycityfor365days.online/hls2/01/00122/s9hghfy6lqnn_h/index-v1-a1.m3u8?t=xCrVlJr2IXaqkZFfp6c-8uC43q_5U1FBJxtJqfXpkIU&s=1783190252&e=43200&f=613485&i=0.0&sp=0
-#EXTINF:-1 tvg-id="FROM" tvg-name="FROM" tvg-logo="https://i.imgur.com/abc123.png" group-title="Armenian", Harry Poter1
-https://vsped-store9-vnz.cdnz.quest/hls2/01/00218/qi3ey1zwl8uq_n/index-v1-a1.m3u8?t=UlebbvryFbzoQUxCOywcKUw6yunnAcZhBB6lIPmQQiY&s=1794600893&e=43200&v=1217240&i=0.0&sp=0
+#EXTINF:-1 tvg-name="MBC 2",MBC 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd
