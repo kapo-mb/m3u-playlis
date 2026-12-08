@@ -189,3 +189,6 @@ https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
 
 #EXTINF:-1 tvg-name="MBC 2",MBC 2
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd
+
+#EXTINF:-1 tvg-name="MBC 2",one
+https://tgn.tulixcdn.com/gin-36bay4/ga-dubaione/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDk6MTM6NDggUE0maGFzaF92YWx1ZT00WENxZFVoUnhRU21hUjh3cFdtVGpnPT0mdmFsaWRtaW51dGVzPTE0NDUmc3RybV9sZW49MjI=
